@@ -1,0 +1,29 @@
+.home-container { max-width: 840px; margin: 40px auto; padding: 0 16px; }
+.home-title { margin-bottom: 8px; }
+.home-subtitle { color: #666; margin: 0 0 24px; }
+
+.card { border: 1px solid #e5e7eb; border-radius: 8px; padding: 16px; margin-bottom: 24px; box-shadow: 0 1px 2px rgba(0,0,0,0.03); }
+.section-title { font-size: 18px; margin: 0 0 12px; }
+
+.form { display: grid; gap: 12px; }
+.grid-two { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+
+.input { padding: 10px 12px; border: 1px solid #e5e7eb; border-radius: 6px; font-size: 14px; }
+.textarea { padding: 10px 12px; border: 1px solid #e5e7eb; border-radius: 6px; font-size: 14px; resize: vertical; }
+
+.actions { display: flex; gap: 8px; justify-content: flex-end; }
+.button { padding: 8px 12px; border: 1px solid #c7d2fe; border-radius: 6px; background: #eef2ff; color: #1e3a8a; cursor: pointer; }
+.button-danger { background: #fee2e2; border-color: #fecaca; color: #991b1b; }
+
+.list-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+.filter { display: flex; align-items: center; gap: 8px; }
+.label { font-size: 14px; color: #555; }
+
+.job-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+.job-card { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px; border: 1px solid #e5e7eb; border-radius: 8px; }
+.job-title { font-weight: 600; }
+.job-meta { font-size: 13px; color: #555; }
+.job-notes { margin-top: 6px; font-size: 14px; }
+.empty-hint { color: #666; font-style: italic; }
+.error-banner { color: #991b1b; background: #fee2e2; border: 1px solid #fecaca; border-radius: 6px; padding: 8px 10px; margin-bottom: 12px; }
+.loading { color: #374151; font-size: 14px; margin-bottom: 8px; }
